@@ -66,6 +66,49 @@
      "ok": false
     }
    ]
+  },
+  "us-ri-newport-county-whats-up-newp": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://whatsupnewp.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://whatsupnewp.com/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://whatsupnewp.com/category/artsandculture/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://whatsupnewp.com/category/things-to-do/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://whatsupnewp.com/category/sports/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://whatsupnewp.com/obituaries/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
   }
  }
 }

@@ -15,6 +15,92 @@
     }
    ]
   },
+  "us-ri-nbc-10-wjar": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://turnto10.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://turnto10.com/news/local.rss",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-rhode-island-current": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://rhodeislandcurrent.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://rhodeislandcurrent.com/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-ri-gov-press-releases": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.ri.gov/press/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.ri.gov/press/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-ripta": {
+   "checked": "2026-11-30",
+   "ok": false,
+   "problems": [
+    "home returns HTTP 403: https://www.ripta.com/",
+    "rss returns HTTP 403: https://www.ripta.com/rss.xml",
+    "html returns HTTP 403: https://www.ripta.com/alerts"
+   ],
+   "endpoints": [
+    {
+     "url": "https://www.ripta.com/",
+     "kind": "home",
+     "http": 403,
+     "ok": false
+    },
+    {
+     "url": "https://www.ripta.com/rss.xml",
+     "kind": "rss",
+     "http": 403,
+     "ok": false
+    },
+    {
+     "url": "https://www.ripta.com/alerts",
+     "kind": "html",
+     "http": 403,
+     "ok": false
+    }
+   ]
+  },
   "us-ri-save-the-bay": {
    "checked": "2026-11-24",
    "ok": true,

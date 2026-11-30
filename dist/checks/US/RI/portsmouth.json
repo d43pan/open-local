@@ -2,6 +2,80 @@
  "schema": "open-local/checks/1",
  "home": "US/RI/portsmouth",
  "sources": {
+  "us-ri-portsmouth-arts-guild": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://portsmoutharts.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://portsmoutharts.org/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-portsmouth-clements-marketplace": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.clementsmarket.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.clementsmarket.com/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-portsmouth-greenvale-vineyards": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://greenvale.com/",
+     "kind": "home",
+     "skipped": "marked not readable by agents"
+    },
+    {
+     "url": "https://greenvale.com/music-and-events/",
+     "kind": "html",
+     "skipped": "marked not readable by agents"
+    }
+   ]
+  },
+  "us-ri-portsmouth-historical-society": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://portsmouthhistorical.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://portsmouthhistorical.org/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-portsmouth-meeting-videos": {
    "checked": "2026-11-24",
    "ok": true,
@@ -52,6 +126,39 @@
     },
     {
      "url": "https://patch.com/feeds/rhode-island/portsmouth",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-portsmouth-town-council": {
+   "checked": "2026-11-30",
+   "ok": false,
+   "problems": [
+    "rss feed is empty: https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=2697&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies="
+   ],
+   "endpoints": [
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2697",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2697",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=9&entityID=2697&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=2697&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
      "kind": "rss",
      "http": 200,
      "ok": true

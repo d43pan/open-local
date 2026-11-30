@@ -2,6 +2,55 @@
  "schema": "open-local/checks/1",
  "home": "US/farm-coast",
  "sources": {
+  "us-farm-coast-farmcoast-new-england": {
+   "checked": "2026-11-30",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.farmcoast.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/little-compton-1",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/tiverton",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/westport-1",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/farms-and-farmstands",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/places-to-eat",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.farmcoast.com/sitemap.xml",
+     "kind": "sitemap",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-farm-coast-south-coast-artists": {
    "checked": "2026-11-24",
    "ok": true,
