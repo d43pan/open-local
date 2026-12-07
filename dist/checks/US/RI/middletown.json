@@ -2,6 +2,50 @@
  "schema": "open-local/checks/1",
  "home": "US/RI/middletown",
  "sources": {
+  "us-ri-middletown-clerkbase": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://clerkshq.com/middletown-ri",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://clerkshq.com/middletown-ri",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-middletown-newport-vineyards": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://newportvineyards.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://newportvineyards.com/events/list/?ical=1",
+     "kind": "ical",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://newportvineyards.com/events/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-middletown-open-meetings-all-bodies": {
    "checked": "2026-11-30",
    "ok": true,

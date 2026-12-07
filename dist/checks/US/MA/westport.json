@@ -93,6 +93,19 @@
     }
    ]
   },
+  "us-ma-westport-buzzards-bay-brewing": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://buzzardsbrew.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ma-westport-community-schools": {
    "checked": "2026-11-30",
    "ok": true,
@@ -131,6 +144,37 @@
     {
      "url": "https://www.westportschools.org/news-media/press-releases",
      "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ma-westport-community-tv": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.youtube.com/@westportcommunitytv",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCROOgZlRktKpL4_F2p4D0xw",
+     "kind": "atom",
+     "blocked": "disallowed by robots.txt"
+    }
+   ]
+  },
+  "us-ma-westport-fire-department": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.westportfire.org/",
+     "kind": "home",
      "http": 200,
      "ok": true
     }
@@ -229,6 +273,31 @@
     }
    ]
   },
+  "us-ma-westport-recreation-council-on-aging": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.westport-ma.com/residents/recreation/index.php",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/residents/council_on_aging/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/government/boards_committees/cultural_council/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ma-westport-river-watershed-alliance": {
    "checked": "2026-11-30",
    "ok": true,
@@ -243,6 +312,37 @@
     {
      "url": "https://www.westportwatershed.org/blog-feed.xml",
      "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ma-westport-shorelines": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.eastbayri.com/westport/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/westport/category/news/browse.rss",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/westport/category/local/browse.html",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/westport/calendar/",
+     "kind": "html",
      "http": 200,
      "ok": true
     }

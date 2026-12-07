@@ -134,6 +134,64 @@
     }
    ]
   },
+  "us-ri-bristol-mount-hope-farm": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.mounthopefarm.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.mounthopefarm.org/farmers-market",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.mounthopefarm.org/upcoming-events?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
+    },
+    {
+     "url": "https://www.mounthopefarm.org/upcoming-events",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.mounthopefarm.org/news",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-bristol-municode-meetings": {
+   "checked": "2026-12-07",
+   "ok": false,
+   "problems": [
+    "home failed (RemoteDisconnected: Remote end closed connection without response): https://bristol-ri.municodemeetings.com/",
+    "html failed (RemoteDisconnected: Remote end closed connection without response): https://bristol-ri.municodemeetings.com/"
+   ],
+   "endpoints": [
+    {
+     "url": "https://bristol-ri.municodemeetings.com/",
+     "kind": "home",
+     "http": null,
+     "ok": false
+    },
+    {
+     "url": "https://bristol-ri.municodemeetings.com/",
+     "kind": "html",
+     "http": null,
+     "ok": false
+    }
+   ]
+  },
   "us-ri-bristol-open-meetings-all-bodies": {
    "checked": "2026-11-30",
    "ok": true,
@@ -147,6 +205,31 @@
     },
     {
      "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=326",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-bristol-rogers-free-library": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://rogersfreelibrary.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://rogersfreelibrary.org/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://rogersfreelibrary.libcal.com/",
      "kind": "html",
      "http": 200,
      "ok": true

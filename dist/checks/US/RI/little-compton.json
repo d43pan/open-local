@@ -83,6 +83,85 @@
     }
    ]
   },
+  "us-ri-little-compton-download-newsletter": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://littlecompton.download/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://littlecompton.download/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-fire-department": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.littlecomptonfirerescue.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-friends-of-sakonnet-lighthouse": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.sakonnetlighthouse.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-garden-club": {
+   "checked": "2026-12-07",
+   "ok": false,
+   "problems": [
+    "rss endpoint is not a feed (not RSS or Atom): https://littlecomptongardenclub.org/feed/"
+   ],
+   "endpoints": [
+    {
+     "url": "https://littlecomptongardenclub.org/",
+     "kind": "home",
+     "http": 202,
+     "ok": true
+    },
+    {
+     "url": "https://littlecomptongardenclub.org/feed/",
+     "kind": "rss",
+     "http": 202,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-grays-grist-mill": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.graysgristmill.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-little-compton-historical-society": {
    "checked": "2026-11-24",
    "ok": false,
@@ -160,6 +239,18 @@
     }
    ]
   },
+  "us-ri-little-compton-prevention-coalition-facebook": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.facebook.com/LCPrevention/",
+     "kind": "home",
+     "skipped": "marked not readable by agents"
+    }
+   ]
+  },
   "us-ri-little-compton-sakonnet-garden": {
    "checked": "2026-11-30",
    "ok": true,
@@ -179,6 +270,49 @@
     },
     {
      "url": "https://www.sakonnetgarden.net/sitemap.xml",
+     "kind": "sitemap",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-sakonnet-preservation-association": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.sakonnetpreservation.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-sakonnet-vineyard": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.sakonnetwine.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.sakonnetwine.com/events?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
+    },
+    {
+     "url": "https://www.sakonnetwine.com/menu",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.sakonnetwine.com/sitemap.xml",
      "kind": "sitemap",
      "http": 200,
      "ok": true
@@ -213,6 +347,36 @@
     {
      "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=1841&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
      "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-sogkonate-garden-club": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.sogkonate.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.sogkonate.org/upcoming-public-events?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
+    },
+    {
+     "url": "https://www.sogkonate.org/upcoming-public-events",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.sogkonate.org/sitemap.xml",
+     "kind": "sitemap",
      "http": 200,
      "ok": true
     }
@@ -269,6 +433,49 @@
     }
    ]
   },
+  "us-ri-little-compton-town-website": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.littlecomptonri.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.littlecomptonri.org/newslist.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.littlecomptonri.org/government/town_council/agendas.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.littlecomptonri.org/government/boards_commissions/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.littlecomptonri.org/departments/emergency_management/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.littlecomptonri.org/departments/police/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-little-compton-united-congregational-church": {
    "checked": "2026-11-24",
    "ok": true,
@@ -283,6 +490,25 @@
     {
      "url": "https://www.ucclittlecompton.org/calendar.html",
      "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-wishing-stone-farm": {
+   "checked": "2026-12-07",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.wishingstonefarm.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.wishingstonefarm.com/sitemap.xml",
+     "kind": "sitemap",
      "http": 200,
      "ok": true
     }
@@ -303,6 +529,39 @@
     },
     {
      "url": "https://www.youngfamilyfarm.com/blog-feed.xml",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-little-compton-zoning-board": {
+   "checked": "2026-12-07",
+   "ok": false,
+   "problems": [
+    "rss feed is empty: https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=1844&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies="
+   ],
+   "endpoints": [
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=1844",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=1844",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=9&entityID=1844&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=1844&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
      "kind": "rss",
      "http": 200,
      "ok": true
