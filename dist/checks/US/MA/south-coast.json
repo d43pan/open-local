@@ -2,6 +2,31 @@
  "schema": "open-local/checks/1",
  "home": "US/MA/south-coast",
  "sources": {
+  "us-ma-south-coast-dartmouth-week": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://dartmouth.theweektoday.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://dartmouth.theweektoday.com/rss.xml",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://dartmouth.theweektoday.com/tags/westport",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ma-south-coast-fall-river-reporter": {
    "checked": "2026-12-07",
    "ok": true,
@@ -34,6 +59,25 @@
     },
     {
      "url": "https://newbedfordlight.org/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ma-south-coast-srta": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.srtabus.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.srtabus.com/feed/",
      "kind": "rss",
      "http": 200,
      "ok": true

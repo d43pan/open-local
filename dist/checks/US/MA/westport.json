@@ -93,6 +93,25 @@
     }
    ]
   },
+  "us-ma-westport-building-department": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.westport-ma.com/departments/building/index.php",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://permiteyes.us/westport/loginuser.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ma-westport-buzzards-bay-brewing": {
    "checked": "2026-12-07",
    "ok": true,
@@ -342,6 +361,61 @@
     },
     {
      "url": "https://www.eastbayri.com/westport/calendar/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ma-westport-town-website": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.westport-ma.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/rss.xml",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/newslist.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/calendar.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/where_do_i_go_for/bid_opportunities/index.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/sitemap.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/departments/accountant/budget_information.php",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.westport-ma.com/departments/police/notices.php",
      "kind": "html",
      "http": 200,
      "ok": true

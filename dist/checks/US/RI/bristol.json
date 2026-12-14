@@ -103,6 +103,31 @@
     }
    ]
   },
+  "us-ri-bristol-historical-preservation-society": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://bhpsri.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://bhpsri.org/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://bhpsri.org/calendar",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-bristol-linden-place": {
    "checked": "2026-11-30",
    "ok": true,
@@ -129,6 +154,25 @@
     {
      "url": "https://www.lindenplace.org/hours-rates",
      "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-bristol-meeting-videos": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.youtube.com/@townofbristolrhodeisland418",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.youtube.com/@townofbristolrhodeisland418",
+     "kind": "video",
      "http": 200,
      "ok": true
     }
@@ -205,6 +249,56 @@
     },
     {
      "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=326",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-bristol-phoenix": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.eastbayri.com/bristol/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/bristol/category/news/browse.rss",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/bristol/category/local/browse.html",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-bristol-roger-williams-university": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.rwu.edu/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.rwu.edu/news",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.rwu.edu/events",
      "kind": "html",
      "http": 200,
      "ok": true

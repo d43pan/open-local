@@ -180,6 +180,39 @@
      "ok": true
     }
    ]
+  },
+  "us-ri-wpri-12": {
+   "checked": "2026-12-14",
+   "ok": false,
+   "problems": [
+    "home returns HTTP 403: https://www.wpri.com/"
+   ],
+   "endpoints": [
+    {
+     "url": "https://www.wpri.com/",
+     "kind": "home",
+     "http": 403,
+     "ok": false
+    },
+    {
+     "url": "https://www.wpri.com/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.wpri.com/news/local-news/east-bay/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.wpri.com/news/local-news/se-mass/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
   }
  }
 }

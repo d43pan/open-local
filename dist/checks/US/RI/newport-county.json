@@ -45,6 +45,25 @@
     }
    ]
   },
+  "us-ri-newport-county-greater-newport-chamber": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.newportchamber.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.newportchamber.com/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-newport-county-newport-this-week": {
    "checked": "2026-11-24",
    "ok": false,

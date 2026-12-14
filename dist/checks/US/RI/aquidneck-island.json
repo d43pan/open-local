@@ -21,6 +21,25 @@
     }
    ]
   },
+  "us-ri-aquidneck-island-newport-art-museum": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://newportartmuseum.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://newportartmuseum.org/calendar/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-aquidneck-island-newport-live": {
    "checked": "2026-11-30",
    "ok": true,

@@ -196,6 +196,31 @@
     }
    ]
   },
+  "us-ri-portsmouth-open-meetings-all-bodies": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2705",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=Portsmouth",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2705",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-portsmouth-parks-recreation": {
    "checked": "2026-11-24",
    "ok": true,
@@ -292,6 +317,56 @@
     }
    ]
   },
+  "us-ri-portsmouth-prudence-island-ferry": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://prudencebayislandstransport.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://prudencebayislandstransport.com/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-portsmouth-school-committee": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2674",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2674",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=9&entityID=2674&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=2674&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-portsmouth-school-department": {
    "checked": "2026-12-07",
    "ok": true,
@@ -344,6 +419,49 @@
     }
    ]
   },
+  "us-ri-portsmouth-town-website": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.portsmouthri.gov/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.portsmouthri.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.portsmouthri.gov/RSSFeed.aspx?ModID=63&CID=All-0",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.portsmouthri.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.portsmouthri.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+     "kind": "ical",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.portsmouthri.gov/Rss.aspx",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-portsmouth-water-and-fire-district": {
    "checked": "2026-12-07",
    "ok": true,
@@ -357,6 +475,37 @@
     },
     {
      "url": "https://portsmouthwater.org/feed/",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-portsmouth-zoning-board": {
+   "checked": "2026-12-14",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2704",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=2704",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=9&entityID=2704&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
+     "kind": "rss",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=2704&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies=",
      "kind": "rss",
      "http": 200,
      "ok": true
