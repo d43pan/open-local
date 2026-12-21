@@ -3,13 +3,32 @@
  "home": "US/RI",
  "sources": {
   "us-ri-boston-globe-rhode-island": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
     {
      "url": "https://www.bostonglobe.com/metro/rhode-island/",
      "kind": "home",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-eastbayri-things-to-do": {
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.eastbayri.com/category/things-to-do/browse.html",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.eastbayri.com/category/things-to-do/browse.rss",
+     "kind": "rss",
      "http": 200,
      "ok": true
     }
@@ -144,7 +163,7 @@
    ]
   },
   "us-ri-save-the-bay": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -163,7 +182,7 @@
    ]
   },
   "us-ri-the-publics-radio": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [

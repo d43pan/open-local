@@ -83,8 +83,33 @@
     }
    ]
   },
+  "us-ri-tiverton-evelyns-drive-in": {
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.evelynsdrivein.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.evelynsdrivein.com/menu-1",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.evelynsdrivein.com/about-evelyns-drivein",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-tiverton-farmers-market": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -93,6 +118,11 @@
      "kind": "home",
      "http": 200,
      "ok": true
+    },
+    {
+     "url": "https://www.tivertonfarmersmarket.com/popup-events?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
     },
     {
      "url": "https://www.tivertonfarmersmarket.com/popup-events",
@@ -109,7 +139,7 @@
    ]
   },
   "us-ri-tiverton-four-corners": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -118,6 +148,11 @@
      "kind": "home",
      "http": 200,
      "ok": true
+    },
+    {
+     "url": "https://www.tivertonfourcorners.com/events-2?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
     },
     {
      "url": "https://www.tivertonfourcorners.com/events-2",
@@ -146,7 +181,7 @@
    ]
   },
   "us-ri-tiverton-four-corners-arts-center": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -155,6 +190,11 @@
      "kind": "home",
      "http": 200,
      "ok": true
+    },
+    {
+     "url": "https://www.fourcornersarts.org/events?format=json",
+     "kind": "events",
+     "blocked": "disallowed by robots.txt"
     },
     {
      "url": "https://www.fourcornersarts.org/events",
@@ -201,6 +241,25 @@
     },
     {
      "url": "https://www.graysicecream.com/about-us",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
+  "us-ri-tiverton-groundswell-cafe-bakery": {
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.groundswellguild.com/locations/cafe-bakery",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.groundswellguild.com/menu/tiverton-cafe-bakery",
      "kind": "html",
      "http": 200,
      "ok": true
@@ -386,7 +445,7 @@
    ]
   },
   "us-ri-tiverton-planning-board": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": false,
    "problems": [
     "rss feed is empty: https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=3530&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies="

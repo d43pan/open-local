@@ -3,7 +3,7 @@
  "home": "US/RI/little-compton",
  "sources": {
   "us-ri-little-compton-agricultural-conservancy-trust": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -249,10 +249,10 @@
    ]
   },
   "us-ri-little-compton-historical-society": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": false,
    "problems": [
-    "rss feed has published nothing for 1105 days: https://littlecompton.org/feed/"
+    "rss feed has published nothing for 1132 days: https://littlecompton.org/feed/"
    ],
    "endpoints": [
     {
@@ -558,11 +558,9 @@
    ]
   },
   "us-ri-little-compton-school-committee": {
-   "checked": "2026-11-24",
-   "ok": false,
-   "problems": [
-    "rss feed is empty: https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=1841&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies="
-   ],
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
    "endpoints": [
     {
      "url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?subtopmenuId=201&EntityID=1841",
@@ -690,7 +688,7 @@
    ]
   },
   "us-ri-little-compton-town-council": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": false,
    "problems": [
     "rss feed is empty: https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=7&entityID=1843&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=&PublicBodies="
@@ -766,7 +764,7 @@
    ]
   },
   "us-ri-little-compton-united-congregational-church": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -804,10 +802,10 @@
    ]
   },
   "us-ri-little-compton-young-family-farm": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": false,
    "problems": [
-    "rss feed has published nothing for 280 days: https://www.youngfamilyfarm.com/blog-feed.xml"
+    "rss feed has published nothing for 307 days: https://www.youngfamilyfarm.com/blog-feed.xml"
    ],
    "endpoints": [
     {

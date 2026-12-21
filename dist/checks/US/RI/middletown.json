@@ -103,6 +103,25 @@
     }
    ]
   },
+  "us-ri-middletown-public-library": {
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://middletownpubliclibraryri.org/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://middletownpubliclibraryri.libcal.com/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-middletown-public-schools": {
    "checked": "2026-12-14",
    "ok": true,

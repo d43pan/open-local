@@ -3,7 +3,7 @@
  "home": "US/RI/newport-county",
  "sources": {
   "us-ri-newport-county-discover-newport": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": true,
    "problems": [],
    "endpoints": [
@@ -32,7 +32,25 @@
      "ok": true
     },
     {
+     "url": "https://www.discovernewport.org/about-newport/nine-coastal-communities/bristol/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.discovernewport.org/about-newport/nine-coastal-communities/warren/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    },
+    {
      "url": "https://www.discovernewport.org/events/",
+     "kind": "events",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.discovernewport.org/newport-restaurant-week/",
      "kind": "html",
      "http": 200,
      "ok": true
@@ -64,12 +82,33 @@
     }
    ]
   },
+  "us-ri-newport-county-newport-daily-news": {
+   "checked": "2026-12-21",
+   "ok": true,
+   "problems": [],
+   "endpoints": [
+    {
+     "url": "https://www.newportri.com/",
+     "kind": "home",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "https://www.newportri.com/",
+     "kind": "html",
+     "http": 200,
+     "ok": true
+    }
+   ]
+  },
   "us-ri-newport-county-newport-this-week": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-21",
    "ok": false,
    "problems": [
     "home failed (TimeoutError: timed out): https://www.newportthisweek.com/",
-    "rss failed (TimeoutError: timed out): https://www.newportthisweek.com/feed/"
+    "rss failed (TimeoutError: timed out): https://www.newportthisweek.com/feed/",
+    "rss failed (TimeoutError: timed out): https://www.newportthisweek.com/category/dining-entertainment/feed/",
+    "rss failed (TimeoutError: timed out): https://www.newportthisweek.com/category/calendar/feed/"
    ],
    "endpoints": [
     {
@@ -80,6 +119,18 @@
     },
     {
      "url": "https://www.newportthisweek.com/feed/",
+     "kind": "rss",
+     "http": null,
+     "ok": false
+    },
+    {
+     "url": "https://www.newportthisweek.com/category/dining-entertainment/feed/",
+     "kind": "rss",
+     "http": null,
+     "ok": false
+    },
+    {
+     "url": "https://www.newportthisweek.com/category/calendar/feed/",
      "kind": "rss",
      "http": null,
      "ok": false
